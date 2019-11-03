@@ -1,4 +1,4 @@
-If you are on on this page you are probably wondering why you need to do this. If not skip to the "How to do this section".
+If you are on on this page you are probably wondering why you need to do this. If not skip to the [Tell me how to do this!](https://github.com/Jake-Nolder/coding_challenge/wiki/Kerfuffle.-I-have-to-download-tax-tables%3F#tell-me-how-to-do-it).
 
 ## Is this necessary?
 Yes it sure is. Most of the tax tables have already been downloaded however there may be changes, updates, revisions, new additions, etc that have been done or added.
