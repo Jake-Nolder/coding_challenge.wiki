@@ -1,1 +1,1 @@
-If you do find any issues please check our error page [I got errors?](https://github.com/Jake-Nolder/coding_challenge/wiki/4.-I-got-errors%3F) first, before raising an issue.
+If you do have or find any issues please check our error page [I got errors?](https://github.com/Jake-Nolder/coding_challenge/wiki/4.-I-got-errors%3F) first, before raising an issue.
