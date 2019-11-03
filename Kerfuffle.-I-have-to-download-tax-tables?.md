@@ -29,7 +29,11 @@ Ta-da! The extension has been successfully installed. Because no icons were incl
 
 ## How do I use it?
 
+<img src="https://github.com/Jake-Nolder/coding_challenge/blob/master/wiki_images/misc_extension_loaded.png" alt="Loaded extension example image" width="500" />
+
 Once you can see this has been loaded on your extensions page similar to above you can go one of the two pages below ... mainly the one that's relevant or both if you are unsure and click the blue download button at the top-right of the tax table that you require.
+
+<img src="https://github.com/Jake-Nolder/coding_challenge/blob/master/wiki_images/misc_tax_table_download_button.png" alt="Download button example" width="500" />
 
 Current Payroll Year
 https://www.ato.gov.au/Rates/Individual-income-tax-rates/
