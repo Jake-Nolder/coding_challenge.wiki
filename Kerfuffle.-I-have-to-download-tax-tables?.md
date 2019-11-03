@@ -3,7 +3,7 @@ If you are on on this page you are probably wondering why you need to do this. I
 ## Is this necessary?
 Yes it sure is. Most of the tax tables have already been downloaded however there may be changes, updates, revisions, new additions, etc that have been done or added.
 
-In order to keep your package up to date we recommend speaking with your system administrator to use the following instructions to download the tax tables required. Please be sure to send them this pages link and the specific tax tables that you want to use.
+In order to keep your package up to date, we recommend speaking with your system administrator to use the following instructions to download the tax tables required. Please be sure to send them this pages link and the specific tax tables that you want to use.
 
 ***
 
