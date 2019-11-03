@@ -31,6 +31,13 @@ Ta-da! The extension has been successfully installed. Because no icons were incl
 
 Once you can see this has been loaded on your extensions page similar to above you can go one of the two pages below ... mainly the one that's relevant or both if you are unsure and click the blue download button at the top-right of the tax table that you require.
 
+Current Payroll Year
+https://www.ato.gov.au/Rates/Individual-income-tax-rates/
+
+Previous Payroll Years
+https://www.ato.gov.au/Rates/Individual-income-tax-for-prior-years/
+
+***
 
 ## Where do I put the downloaded file?
 Once you have downloaded the tax table file you can go ahead and move this file to its new home. This is the above mentioned coding_challenge/client/public/tax_tables folder. Once the file is snug and mingled with the other friends it is time to restart the server and run payslips till your hearts content.
